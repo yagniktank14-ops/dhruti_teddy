@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Feb — Teddy Day</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* 🔒 MOBILE SAFE BODY */
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ffe0ec,#fff4f8);
+  color:#5a2a3a;
+
+  min-height:100svh;
+  padding:20px 14px calc(28px + env(safe-area-inset-bottom));
+  padding-top:calc(20px + env(safe-area-inset-top));
+
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+
+  overflow-y:auto;
+}
+
+/* 🧸 TEDDY BACKGROUND */
+.teddy-bg{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+}
+
+.teddy{
+  position:absolute;
+  font-size:64px;
+  opacity:.18;
+  animation:float 18s linear infinite;
+}
+
+.t1{left:5%; top:95%; animation-delay:0s}
+.t2{left:20%; top:100%; animation-delay:4s}
+.t3{left:40%; top:92%; animation-delay:8s}
+.t4{left:60%; top:105%; animation-delay:2s}
+.t5{left:75%; top:98%; animation-delay:6s}
+.t6{left:90%; top:110%; animation-delay:10s}
+
+.pink{color:#ff8fab}
+.blue{color:#9ad0ff}
+.yellow{color:#ffd166}
+.purple{color:#cdb4db}
+.peach{color:#ffb4a2}
+.mint{color:#9bf6ff}
+
+@keyframes float{
+  from{transform:translateY(0) rotate(0deg)}
+  to{transform:translateY(-130vh) rotate(360deg)}
+}
+
+/* ✨ SOFT LIGHT MOVEMENT */
+.bg-light{
+  position:fixed;
+  inset:-30%;
+  background:
+    radial-gradient(circle at 30% 30%, #ffffffaa, transparent 40%),
+    radial-gradient(circle at 70% 60%, #ffd6e8aa, transparent 45%);
+  animation:moveLight 16s ease-in-out infinite alternate;
+  z-index:1;
+}
+@keyframes moveLight{
+  from{transform:translate(0,0)}
+  to{transform:translate(-40px,-60px)}
+}
+
+/* 📦 CONTENT CARD */
+.card{
+  position:relative;
+  z-index:2;
+  width:min(92vw,420px);
+  text-align:center;
+  padding:32px 20px 36px;
+  margin-top:8px;
+}
+
+/* 📝 TEXT */
+.line{
+  font-size:17px;
+  line-height:1.9;
+  opacity:0;
+  animation:fadeIn 1.6s ease forwards;
+}
+.small{
+  font-size:14px;
+  opacity:.7;
+}
+@keyframes fadeIn{
+  to{opacity:1}
+}
+
+/* ⏱️ ANIMATION DELAYS */
+#l1{animation-delay:1s}
+#l2{animation-delay:5s}
+#l3{animation-delay:9s}
+#l4{animation-delay:13s}
+#final{animation-delay:18s}
+
+/* 🧾 FOOTER SIGNATURE */
+.footer{
+  margin-top:26px;
+  margin-bottom:12px;
+  font-size:14px;
+  opacity:0;
+  animation:footerIn 2s ease forwards;
+  animation-delay:26s;
+}
+@keyframes footerIn{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:.9;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND TEDDYS -->
+<div class="teddy-bg">
+  <div class="teddy t1 pink">🧸</div>
+  <div class="teddy t2 blue">🧸</div>
+  <div class="teddy t3 yellow">🧸</div>
+  <div class="teddy t4 purple">🧸</div>
+  <div class="teddy t5 peach">🧸</div>
+  <div class="teddy t6 mint">🧸</div>
+</div>
+
+<div class="bg-light"></div>
+
+<!-- MAIN CONTENT -->
+<div class="card">
+
+  <div class="line small" id="l1">
+    10 Feb — Teddy Day
+  </div>
+
+  <div class="line" id="l2">
+    आज teddy देने का दिन है…
+  </div>
+
+  <div class="line" id="l3">
+    पर <b>Dhruti</b>,<br>
+    teddy का मतलब खिलौना नहीं होता।
+  </div>
+
+  <div class="line" id="l4">
+    teddy का मतलब होता है —<br>
+    कोई जो बिना बोले पास बैठा हो।
+  </div>
+
+  <div class="line" id="final">
+    ये teddy soft है,<br>
+    क्योंकि इसे पकड़ना नहीं पड़ता।<br><br>
+
+    ये teddy बोलता नहीं,<br>
+    क्योंकि इसे साबित नहीं करना पड़ता।<br><br>
+
+    Dhruti,<br>
+    जब भी तुम्हें लगे कि तुम अकेली हो,<br>
+    बस इतना याद रखना —<br>
+    कोई है जो दूर होकर भी<br>
+    तुम्हारे पास बैठा है।<br><br>
+
+    आज Teddy Day है,<br>
+    और आज मैंने तुम्हें teddy नहीं दिया…<br>
+    <b>मैं खुद यहीं छोड़ गया हूँ।</b>
+  </div>
+
+  <div class="footer">
+    — Tumhara Best Friend (Teddy) 🧸
+  </div>
+
+</div>
+
+</body>
+</html>
